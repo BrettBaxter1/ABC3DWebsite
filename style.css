@@ -171,7 +171,8 @@ body {
   background: linear-gradient(#fff59d, #fdd835);
 }
 
-.tutorial-banner a:nth-child(1) {
+.tutorial-banner a:nth-child(1),
+.tutorial-banner a:nth-child(7) {
   background: linear-gradient(#ff8080, #e53935);
 }
 
@@ -292,6 +293,12 @@ body {
 .tutorial-figure figcaption {
   margin-top: 0.5rem;
   text-align: center;
+}
+
+.practical-page .tutorial-figure {
+  max-width: 640px;
+  margin-right: auto;
+  margin-left: auto;
 }
 
 .tools-page .tutorial-figure {

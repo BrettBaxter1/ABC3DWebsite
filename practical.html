@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practical Use - ABC3D</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="site-layout">
+      <header class="site-header"><img class="header-cube" src="resources/3dcube.gif" alt="3D cube" /><div><a href="index.html" class="site-title"><img class="site-logo" src="resources/ABC3D-Horizontal_Logo.svg" alt="ABC3D home" /></a></div></header>
+      <div class="ad-banner"><img src="resources/ad.gif" alt="Advertisement" /></div>
+      <aside class="site-sidebar"><nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="team.html">The Team</a></li><li><a href="faqs.html">FAQs</a></li><li><a href="downloads.html">Downloads</a></li><li><a href="elements.html">Tutorial</a></li></ul></nav></aside>
+      <main class="site-content practical-page">
+        <nav class="tutorial-banner" aria-label="Tutorial sections"><a href="elements.html">Elements</a><a href="tools.html">Tools</a><a href="modes.html">Modes</a><a href="help.html">Help</a><a href="settings.html">Settings</a><a href="file.html">File I/O</a><a href="practical.html" aria-current="page">Practical Use</a></nav>
+        <h1>Introduction</h1>
+        This is a copy of a tutorial included in the application proper.
+        <h1>Building a House</h1>
+        <p>Now that you've found a home in ABC3D, let's build a house! This tutorial will take you all the way through the program, from start to finishing and exporting.</p>
+
+        <h2>Start Menu</h2>
+        <p>This part's easy! Just click 'Start'.</p>
+        <figure class="tutorial-figure"><img src="tutorial%20images/Building%20a%20House/Start%20Menu.png" alt="Start Menu" /></figure>
+
+        <h2>Modeling</h2>
+        <p>Of course, we'll start with the basic cube. You don't have to follow this exactly - customize however you want.</p>
+        <figure class="tutorial-figure"><img src="tutorial%20images/Basic%20Operations/Translate1.png" alt="Base Cube" /></figure>
+
+        <p>Scale ('+/=') it along the Z axis to make it more rectangular, then move the Y axis up to 1 to make it sit flat along the ground.</p>
+        <figure class="tutorial-figure"><img src="tutorial%20images/Building%20a%20House/House2.png" alt="Stretched Cube" /></figure>
+
+        <p>Now, we'll add the windows. Add in a new cube, shrink it down, and bevel ('B') it to your desired roundness. Duplicate ('CTRL+D') it for more. At least two on the front - we need some sunlight!</p>
+        <figure class="tutorial-figure"><img src="tutorial%20images/Building%20a%20House/House3.png" alt="Windows" /></figure>
+
+        <p>Maybe some doors and a doorknob? I brought in a cube and scaled ('+/=') it to where I wanted, then did the same for a UV sphere.</p>
+        <figure class="tutorial-figure"><img src="tutorial%20images/Building%20a%20House/House4.png" alt="Doors and Doorknob" /></figure>
+
+        <p>And what's a house without a roof? Let's add one. I used a pyramid, put it on top of the house, and scaled it appropriately.</p>
+        <figure class="tutorial-figure"><img src="tutorial%20images/Building%20a%20House/House5.png" alt="Roof" /></figure>
+
+        <p>Wait, what are these and why does it look like a castle? That's right, we're making a castle and I tricked you. I added a cylinder with resolution 6 so it lines up flush with the house, then scaled it up and duplicated it for the other side.</p>
+        <figure class="tutorial-figure"><img src="tutorial%20images/Building%20a%20House/House6.png" alt="Towers" /></figure>
+
+        <p>Next, I subdivided ('Z') the entire roof a few times to make it look tiled.</p>
+        <figure class="tutorial-figure"><img src="tutorial%20images/Building%20a%20House/House7.png" alt="Tiled Roof" /></figure>
+
+        <p>With pillars, we need pointy things on top of them! I started with a cylinder of resolution 6, then used the technique from tutorial 6's cone creation, where I move the point every vertex converges to into the center, then merge ('M') each vertex into that one. From there I scaled ('+/=') it, and duplicated it for the other side.</p>
+        <figure class="tutorial-figure"><img src="tutorial%20images/Building%20a%20House/House8.png" alt="Tower points" /></figure>
+
+        <p>Finally, I scaled ('+/=') the entire thing to add more depth.</p>
+        <figure class="tutorial-figure"><img src="tutorial%20images/Building%20a%20House/House9.png" alt="Finished House" /></figure>
+
+        <h2>Exporting</h2>
+        <p>Now that you're done modeling, let's export the model for further use.</p>
+        <figure class="tutorial-figure"><img src="tutorial%20images/Building%20a%20House/Export1.png" alt="Export Menu" /></figure>
+        <figure class="tutorial-figure"><img src="tutorial%20images/Building%20a%20House/Export2.png" alt="File Dialog" /></figure>
+      </main>
+      <footer class="site-footer"><p><a href="team.html"><img class="contact-footer-image" src="resources/contact.gif" alt="Contact the team" /></a> | 2026 ABC3D</p><img class="geocities-footer-image" src="resources/geocities.gif" alt="GeoCities" /></footer>
+    </div>
+  </body>
+</html>
